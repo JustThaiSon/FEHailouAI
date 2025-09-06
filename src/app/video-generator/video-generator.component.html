@@ -1,0 +1,36 @@
+<div class="input-panel">
+	<div class="panel-title">
+		<svg class="icon" viewBox="0 0 24 24">
+			<path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
+		</svg>
+		Tạo Video
+	</div>
+	<div class="form-group">
+		<label for="videoPrompt">Mô tả video bạn muốn tạo:</label>
+		<textarea id="videoPrompt" class="prompt-textarea" placeholder="Ví dụ: Một con chim đang bay trên bầu trời xanh, đôi cánh vỗ nhẹ nhàng, phong cảnh núi non hùng vĩ..." [(ngModel)]="videoPrompt"></textarea>
+	</div>
+	<div class="settings-grid">
+		<div class="form-group">
+			<label for="videoDuration">Thời lượng:</label>
+			<select id="videoDuration" class="form-select" [(ngModel)]="videoDuration">
+				<option value="3">3 giây</option>
+				<option value="5">5 giây</option>
+				<option value="10">10 giây</option>
+				<option value="15">15 giây</option>
+			</select>
+		</div>
+		<div class="form-group">
+			<label for="videoQuality">Chất lượng:</label>
+			<select id="videoQuality" class="form-select" [(ngModel)]="videoQuality">
+				<option value="720p">720p (HD)</option>
+				<option value="1080p">1080p (Full HD)</option>
+				<option value="4k">4K (Ultra HD)</option>
+			</select>
+		</div>
+	</div>
+	<button class="generate-btn" [disabled]="loading" (click)="generateVideo()">
+		<div class="loading-spinner" *ngIf="loading"></div>
+		<span *ngIf="!loading">🎬 Tạo Video</span>
+		<span *ngIf="loading">Đang tạo video...</span>
+	</button>
+</div>

@@ -1,0 +1,17 @@
+<div class="history-section">
+	<div class="history-title">📜 Lịch sử tạo gần đây</div>
+	<div class="history-list">
+		<ng-container *ngIf="generator.history.length; else noHistory">
+			<div class="history-item" *ngFor="let h of generator.history">
+				<div class="history-prompt">{{ h.type === 'image' ? '🎨' : '🎬' }} {{ h.prompt }}</div>
+				<div class="history-meta">{{ h.timestamp }}</div>
+			</div>
+		</ng-container>
+		<ng-template #noHistory>
+			<div class="history-item">
+				<div class="history-prompt">Chưa có lịch sử nào</div>
+				<div class="history-meta">Bắt đầu tạo nội dung đầu tiên của bạn!</div>
+			</div>
+		</ng-template>
+	</div>
+</div>

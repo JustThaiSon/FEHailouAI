@@ -1,0 +1,36 @@
+/* History Section */
+.history-section {
+	margin-top: 40px;
+	background: #f8f9fa;
+	border-radius: 15px;
+	padding: 25px;
+}
+.history-title {
+	font-size: 1.3rem;
+	font-weight: 600;
+	color: #2c3e50;
+	margin-bottom: 20px;
+}
+.history-list {
+	max-height: 300px;
+	overflow-y: auto;
+}
+.history-item {
+	background: white;
+	padding: 15px;
+	border-radius: 8px;
+	margin-bottom: 10px;
+	border-left: 4px solid #667eea;
+	transition: all 0.3s ease;
+}
+.history-item:hover {
+	transform: translateX(5px);
+}
+.history-prompt {
+	font-weight: 500;
+	margin-bottom: 5px;
+}
+.history-meta {
+	font-size: 0.8rem;
+	color: #666;
+}
